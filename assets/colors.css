@@ -1,0 +1,127 @@
+/* ============================================================
+   Cyber University Academic Design System v1.0
+   COLOR TOKENS — dual-mode (Dark + Light)
+   Primary palette derived from the official logo mark (#00B3FD).
+   Semantic + diagram-flow colors are restrained supporting hues.
+   RGB channel tokens (space-separated) exist for rgb(var(--x) / a) use.
+   ============================================================ */
+
+:root {
+  /* --- Brand (mode-independent) ------------------------------ */
+  --brand-primary:        #00B3FD;        /* rgb(0,179,253) logo cyan */
+  --brand-primary-rgb:    0 179 253;      /* @kind color */
+  --brand-secondary:      #0B6FB8;        /* rgb(11,111,184) deep blue */
+  --brand-secondary-rgb:  11 111 184;     /* @kind color */
+  --brand-accent:         #00E0C4;        /* rgb(0,224,196) tech teal */
+  --brand-accent-rgb:     0 224 196;      /* @kind color */
+  --brand-ink:            #1C1E26;        /* rgb(28,30,38) logo wordmark */
+  --brand-ink-rgb:        28 30 38;       /* @kind color */
+
+  /* --- Diagram / flow semantics (base; tuned per mode below) -- */
+  --success:            #2F9E5B;
+  --success-rgb:        47 158 91;        /* @kind color */
+  --warning:            #F5A623;
+  --warning-rgb:        245 166 35;       /* @kind color */
+  --critical:           #E5343B;
+  --critical-rgb:       229 52 59;        /* @kind color */
+  --flow-data:          #00B3FD;          /* solid cyan  */
+  --flow-data-rgb:      0 179 253;        /* @kind color */
+  --flow-power:         #FFD400;          /* live wire   */
+  --flow-power-rgb:     255 212 0;        /* @kind color */
+  --flow-air-cool:      #26C6DA;          /* cool teal   */
+  --flow-air-cool-rgb:  38 198 218;       /* @kind color */
+  --flow-thermal-hot:   #FF5722;          /* hot orange  */
+  --flow-thermal-hot-rgb: 255 87 34;      /* @kind color */
+  --verified:           #2F9E5B;          /* verified = success green */
+
+  /* --- Radius / border / shadow scales (mode-independent) ----- */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --border-hairline: 1px;
+  --border-strong:   2px;
+
+  color-scheme: dark;
+}
+
+/* ============================================================
+   DARK MODE  (default) — graphite / deep-navy academic surfaces
+   ============================================================ */
+:root,
+[data-theme="dark"] {
+  --bg-primary:      #0E1621;
+  --bg-primary-rgb:  14 22 33;        /* @kind color */
+  --bg-secondary:    #131E2B;
+  --bg-secondary-rgb: 19 30 43;       /* @kind color */
+  --surface:         #17232F;
+  --surface-rgb:     23 35 47;        /* @kind color */
+  --surface-elevated:#1E2E3D;
+  --surface-elevated-rgb: 30 46 61;   /* @kind color */
+
+  --text-primary:    #F2F6FA;
+  --text-primary-rgb: 242 246 250;    /* @kind color */
+  --text-secondary:  #A7B4C2;
+  --text-secondary-rgb: 167 180 194;  /* @kind color */
+  --text-muted:      #6E7C8C;
+
+  --border:          #2A3A4A;
+  --border-rgb:      42 58 74;        /* @kind color */
+  --border-strong-color: #3A4D60;
+
+  /* brand tuned for dark surfaces */
+  --brand-on-surface: #33C3FE;        /* slightly lifted for contrast */
+  --accent-soft:      rgba(0 179 253 / 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.40);
+  --shadow-md: 0 6px 20px rgba(0 0 0 / 0.45);
+  --shadow-lg: 0 18px 48px rgba(0 0 0 / 0.55);
+
+  --focus-ring: 0 0 0 3px rgba(0 179 253 / 0.45);
+
+  color-scheme: dark;
+}
+
+/* ============================================================
+   LIGHT MODE — complete professional theme, NOT an inversion
+   Soft light-neutral backgrounds, dark readable ink, subtle borders
+   ============================================================ */
+[data-theme="light"] {
+  --bg-primary:      #F5F7FA;
+  --bg-primary-rgb:  245 247 250;     /* @kind color */
+  --bg-secondary:    #EAEEF3;
+  --bg-secondary-rgb: 234 238 243;    /* @kind color */
+  --surface:         #FFFFFF;
+  --surface-rgb:     255 255 255;     /* @kind color */
+  --surface-elevated:#FFFFFF;
+  --surface-elevated-rgb: 255 255 255;/* @kind color */
+
+  --text-primary:    #14202B;
+  --text-primary-rgb: 20 32 43;       /* @kind color */
+  --text-secondary:  #566573;
+  --text-secondary-rgb: 86 101 115;   /* @kind color */
+  --text-muted:      #8A98A6;
+
+  --border:          #D8E0E8;
+  --border-rgb:      216 224 232;     /* @kind color */
+  --border-strong-color: #B9C6D2;
+
+  --brand-on-surface: #0079C4;        /* darkened cyan for AA text on white */
+  --accent-soft:      rgba(0 179 253 / 0.10);
+
+  /* semantics darkened slightly for contrast on light surfaces */
+  --success:  #1E8A4C;
+  --warning:  #C9820E;
+  --critical: #C4262C;
+
+  --shadow-sm: 0 1px 2px rgba(20 32 43 / 0.06);
+  --shadow-md: 0 6px 18px rgba(20 32 43 / 0.08);
+  --shadow-lg: 0 18px 44px rgba(20 32 43 / 0.12);
+
+  --focus-ring: 0 0 0 3px rgba(0 179 253 / 0.35);
+
+  color-scheme: light;
+}

@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DIK1305 A11 amaliy mashg‘uloti. Git va GitHub’da bitta umumiy IT resurslari katalogiga hissa qo‘shing.">
+  <title>DIK1305 A11 · Git va GitHub</title>
+  <link rel="icon" href="assets/CyberUniversity_mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/colors.css">
+  <link rel="stylesheet" href="assets/typography.css">
+  <link rel="stylesheet" href="assets/spacing.css">
+  <link rel="stylesheet" href="assets/fonts_local.css">
+  <link rel="stylesheet" href="assets/mockup.css">
+  <link rel="stylesheet" href="assets/platform.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#dars">Darsga o‘tish</a>
+  <header class="topbar">
+    <div class="top-inner">
+      <a href="#tushuntirish" class="logo-link" aria-label="Dars boshiga">
+        <img class="logo" src="assets/CyberUniversity_logo_light.svg" alt="Cyber University" width="137" height="47">
+      </a>
+      <div class="course">Dasturiy injiniringga kirish</div>
+      <div class="course-id">
+        <span>DIK1305</span><strong>A11 · Amaliy mashg‘ulot</strong>
+        <button class="header-button" type="button" data-open-repo hidden>GitHub reposi</button>
+        <button class="header-button theme-button" id="theme-toggle" type="button" aria-label="Tungi rejimga o‘tish" title="Tungi rejimga o‘tish">☾</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="dars" tabindex="-1">
+    <nav class="stepper" aria-label="Mashg‘ulot bosqichlari">
+      <a class="step" href="#tushuntirish" data-nav="tushuntirish" aria-current="step"><span class="step-bubble">01</span><span><small>Dars haqida</small><strong>Nima qilamiz?</strong></span></a>
+      <a class="step" href="#namoyish" data-nav="namoyish"><span class="step-bubble">02</span><span><small>O‘qituvchi</small><strong>Darsni olib borish</strong></span></a>
+      <a class="step" href="#vazifa" data-nav="vazifa"><span class="step-bubble">03</span><span><small>Talaba</small><strong>Mening vazifam</strong></span></a>
+      <a class="step" href="#natija" data-nav="natija"><span class="step-bubble">04</span><span><small>Natija</small><strong>Guruh katalogi</strong></span></a>
+    </nav>
+
+    <section data-page="tushuntirish" aria-labelledby="title-start">
+      <div class="hero dark-surface" data-theme="dark">
+        <div class="hero-photo"></div>
+        <div class="hero-content">
+          <div class="hero-label"><span></span>11-amaliy mashg‘ulot · Git va GitHub</div>
+          <h1 id="title-start" tabindex="-1">Talabaning IT resurslari</h1>
+          <p>Guruhingiz bitta IT katalogini birga rivojlantiradi. Har bir talaba bitta kartochka qo‘shadi yoki tuzatadi. O‘qituvchi qabul qilgan hissa shu saytda chiqadi.</p>
+          <div class="hero-actions"><a class="button primary" href="#vazifa">Talaba · Vazifani boshlash</a><a class="button terminal-outline" href="#namoyish">O‘qituvchi · Darsni olib borish</a><button class="button terminal-outline" id="open-project-brief" type="button">Vazifada nima qilaman?</button></div>
+        </div>
+      </div>
+      <section class="project-brief" id="project-brief" aria-labelledby="project-brief-title">
+        <article class="card project-panel">
+          <h2 id="project-brief-title" tabindex="-1">Bu loyiha nima haqida?</h2>
+          <p><strong>«Talabaning IT resurslari»</strong> — guruhingiz birga tuzadigan o‘quv katalogi. Unda dasturlash darsligi, dizayn vositasi yoki mashq qilish sayti kabi foydali manbalar jamlanadi.</p>
+          <div class="project-example">
+            <div class="project-example-head">
+              <span class="example-icon" aria-hidden="true">&gt;_</span>
+              <div><p class="eyebrow">TAYYOR KARTOCHKA NAMUNASI</p><h3>Pro Git</h3></div>
+            </div>
+            <dl>
+              <dt>Havola</dt><dd><a href="https://git-scm.com/book" target="_blank" rel="noopener noreferrer">git-scm.com/book</a></dd>
+              <dt>Foydasi</dt><dd>Git’da o‘zgarishlar tarixini saqlash va alohida tarmoqlarda ishlashni misollar bilan o‘rganasiz.</dd>
+            </dl>
+          </div>
+        </article>
+        <article class="card project-panel" aria-labelledby="project-assignment-title">
+          <h2 id="project-assignment-title">Sizdan nima so‘raladi?</h2>
+          <p>O‘qituvchi bergan raqam <strong>bitta kartochkaga</strong> tegishli. Raqamingizga qarab quyidagi vazifalardan birini bajarasiz.</p>
+          <ul class="project-variants">
+            <li><span>01–30</span><div><strong>Yangi manba toping.</strong><p>Nomi, havolasi va foydasini bir jumlada yozing.</p></div></li>
+            <li><span>31–60</span><div><strong>Havolani tuzating.</strong><p>Nomi va izohi berilgan. Ishlaydigan rasmiy havolani kiriting.</p></div></li>
+            <li><span>61–90</span><div><strong>Izoh yozing.</strong><p>Nomi va havolasi tayyor. Undan nimani o‘rganish mumkinligini yozing.</p></div></li>
+          </ul>
+          <p class="project-delivery"><strong>Topshirish.</strong> O‘qituvchiga GitHub Pull Request havolasini yuboring. PDF hisobotni Telegram guruhiga joylang.</p>
+        </article>
+        <div class="project-actions">
+          <button class="button accent" id="start-demo" type="button">Namuna qanday qo‘shilishini ko‘rish</button>
+          <a class="button outline" href="#vazifa">O‘z vazifamga o‘tish</a>
+        </div>
+      </section>
+      <section class="card trainer" id="quick-demo" aria-labelledby="trainer-title">
+        <div class="trainer-header"><div><h2 id="trainer-title" tabindex="-1">Kartochka saytga qanday qo‘shiladi?</h2><p>Misolimiz — Git bo‘yicha <strong>Pro Git</strong> qo‘llanmasi.</p></div><span class="tag sky">1 daqiqalik mashq</span></div>
+        <div class="trainer-track journey-track">
+          <div data-trainer-node="1"><strong>Kompyuter</strong><span id="trainer-local">Fayl tahrirlandi</span></div>
+          <span aria-hidden="true">→</span>
+          <div data-trainer-node="2"><strong>GitHub’dagi nusxa</strong><span id="trainer-branch">O‘zgarish kutilmoqda</span></div>
+          <span aria-hidden="true">→</span>
+          <div data-trainer-node="4"><strong>Guruh katalogi</strong><span id="trainer-main">Kartochka kutilmoqda</span></div>
+        </div>
+        <p id="trainer-status" role="status"></p>
+        <div class="trainer-actions">
+          <button class="button accent" type="button" data-trainer="1">O‘zgarishni saqlash</button>
+          <button class="button accent" type="button" data-trainer="2">GitHub’ga yuborish</button>
+          <button class="button accent" type="button" data-trainer="3">Saytga qo‘shishni taklif qilish</button>
+          <button class="button accent" type="button" data-trainer="4">Taklifni birlashtirish</button>
+          <a class="button accent" id="trainer-start-task" href="#vazifa" hidden>O‘z vazifamni boshlash</a>
+          <button class="button outline" type="button" data-trainer="0" hidden>Qayta boshlash</button>
+        </div>
+      </section>
+      <p class="formal-topic">Git va GitHub yordamida dasturiy loyiha versiyalarini boshqarish</p>
+      <div class="compare-row">
+        <article class="card concept"><div class="symbol" aria-hidden="true">&gt;_</div><div><p class="eyebrow">KOMPYUTERINGIZDA</p><h2>Git</h2><p>Faylda nima o‘zgarganini commit orqali tarixda saqlaydi.</p></div></article>
+        <div class="bridge"><span>push</span><i aria-hidden="true"></i></div>
+        <article class="card concept"><div class="symbol dotted" aria-hidden="true"><span></span><span></span><span></span></div><div><p class="eyebrow">JAMOANING ONLAYN REPOSIDA</p><h2>GitHub</h2><p>Jamoa o‘zgarishni Pull Request orqali ko‘rib chiqadi va birlashtiradi.</p></div></article>
+      </div>
+      <div class="card checkpoint">
+        <div><h2>Bir savol</h2><p>Kompyuterda commit qildingiz. Sherigingiz uni GitHub’da qachon ko‘radi?</p></div>
+        <div class="checkpoint-actions">
+          <button class="button outline" type="button" data-answer="commit">Commitdan keyin</button>
+          <button class="button outline" type="button" data-answer="push">GitHub’ga push qilingach</button>
+        </div>
+        <p class="checkpoint-feedback" id="quiz-feedback" role="status" hidden></p>
+      </div>
+    </section>
+
+    <section data-page="namoyish" aria-labelledby="title-demo" hidden>
+      <div class="section-head">
+        <div><h1 id="title-demo" tabindex="-1">O‘qituvchi yo‘riqnomasi</h1><p>Siz jamoa rahbarisiz. Vazifalarni taqsimlang, takliflarni ko‘rib chiqing va tayyor hissalarni katalogga qo‘shing.</p></div>
+      </div>
+      <section class="card role-guide" aria-labelledby="teacher-steps-title">
+        <h2 id="teacher-steps-title">Darsni 4 qadamda olib boring</h2>
+        <ol>
+          <li><strong>Vazifalarni tarqating.</strong> Har bir talabaga alohida raqam bering. Pastdan raqamni tanlab, havolasini nusxalang.</li>
+          <li><strong>Bitta hissa qo‘shib ko‘rsating.</strong> Quyidagi namoyish bo‘yicha <code>resources/demo.json</code> faylini tahrirlang va GitHub’da Pull Request oching.</li>
+          <li><strong>Talaba PR’ini tekshiring.</strong> GitHub’da <strong>Files changed</strong> bo‘limini oching. Faqat biriktirilgan fayl o‘zgarganini, havola ochilishini va izoh foydali ekanini ko‘ring. Tuzatish kerak bo‘lsa <strong>Request changes</strong> orqali yozing.</li>
+          <li><strong>Qabul qiling va natijani ko‘rsating.</strong> Tayyor PR’da <strong>Merge pull request</strong>ni bosing. Shu saytda <strong>Natija → Katalogni yangilash</strong> orqali kartochkani toping.</li>
+        </ol>
+        <div class="role-actions">
+          <a class="button accent" data-repo-link href="#" hidden>Jamoa repozitoriysini ochish</a>
+          <a class="button outline" data-repo-link data-repo-suffix="/pulls" href="#" hidden>Pull Request’larni ochish</a>
+          <a class="button outline" href="#natija">Guruh katalogini ochish</a>
+          <button class="button outline" type="button" data-open-repo data-repo-empty>Repo havolasini sozlash</button>
+        </div>
+        <div class="teacher-assign">
+          <label for="assign-picker">Tarqatiladigan vazifa</label>
+          <select id="assign-picker"></select>
+          <button class="button outline" type="button" id="copy-assignment">Vazifa havolasini nusxalash</button>
+        </div>
+      </section>
+      <div class="teacher-hero">
+        <div><p class="eyebrow">HOZIRGI QADAM</p><h2 id="teacher-slide-title">Branch’da ishni boshlash</h2><p id="teacher-slide-text">Terminal buyruqlarini ko‘rsating va natijani guruh bilan kuzating.</p></div>
+        <div class="teacher-photo" aria-hidden="true"></div>
+      </div>
+      <div class="teacher-grid">
+        <article class="card panel demo-panel">
+          <div class="panel-head"><div><h2>Umumiy katalog</h2><p>Talabaning IT resurslari</p></div><a class="tag neutral" data-repo-link href="#" hidden>Public repo</a></div>
+          <div class="before-after">
+            <div class="delta before" id="demo-before"><div class="delta-label">OLDIN</div><div class="mini-icon" aria-hidden="true">+</div><h3>Kartochka bo‘sh</h3><p>Namuna hozircha katalogda ko‘rinmaydi.</p></div>
+            <div class="delta after" id="demo-after"><div class="delta-label">BIRLASHTIRILGACH</div><div class="mini-icon filled" aria-hidden="true">&gt;_</div><h3>GitHub Skills</h3><p>GitHub’da amaliy mashqlarni bajarish.</p><span class="domain">skills.github.com</span></div>
+          </div>
+          <div class="file-strip"><span>Namuna fayli</span><code>resources/demo.json</code></div>
+          <details class="sample-details"><summary>Namuna JSON’ni ko‘rish</summary><pre id="demo-json"></pre><button class="button outline" type="button" id="copy-demo-json">JSON’ni nusxalash</button></details>
+        </article>
+        <article class="terminal panel dark-surface" data-theme="dark">
+          <div class="panel-head"><div><h2 id="demo-heading">Terminal</h2><p id="demo-meta">Kompyuterdagi Git</p></div><code class="tag terminal-tag">docs/demo</code></div>
+          <pre class="terminal-body" id="demo-command" aria-label="Joriy qadam buyruqlari"></pre>
+          <div class="next-terminal" aria-live="polite">
+            <strong id="demo-explain-title"></strong><p id="demo-explain"></p>
+          </div>
+          <div class="terminal-actions">
+            <button class="button terminal-outline" type="button" id="demo-prev">Oldingi qadam</button>
+            <button class="button primary" type="button" id="demo-next">Keyingi qadam</button>
+            <a class="button terminal-outline" id="demo-start-task" href="#vazifa" hidden>O‘z vazifamni boshlash</a>
+            <a class="button terminal-outline" data-repo-link data-repo-suffix="/pulls" href="#" hidden>GitHub’da PR’lar</a>
+          </div>
+        </article>
+      </div>
+      <div class="flow-bar demo-flow" aria-label="Namoyish qadamlari" id="demo-flow">
+        <button type="button" data-demo="0">Tahrirlash</button><span aria-hidden="true">→</span>
+        <button type="button" data-demo="1">Commit</button><span aria-hidden="true">→</span>
+        <button type="button" data-demo="2">Push</button><span aria-hidden="true">→</span>
+        <button type="button" data-demo="3">Pull Request</button><span aria-hidden="true">→</span>
+        <button type="button" data-demo="4">Merge</button>
+      </div>
+    </section>
+
+    <section data-page="vazifa" aria-labelledby="title-task" hidden>
+      <div class="section-head">
+        <div><h1 id="title-task" tabindex="-1">Mening vazifam</h1><p id="task-lead">Siz bitta kartochka ustida ishlaysiz. Qabul qilingan kartochka jamoaning umumiy saytida chiqadi.</p></div>
+      </div>
+      <section class="card role-guide" id="student-steps" aria-labelledby="student-steps-title">
+        <h2 id="student-steps-title">Talaba nima qiladi?</h2>
+        <ol>
+          <li><strong>Vazifani oling.</strong> O‘qituvchi bergan havolani oching yoki pastdan o‘z raqamingizni tanlang.</li>
+          <li><strong>Kartochkani tayyorlang.</strong> Ko‘rsatilgan maydonlarni to‘ldiring va tayyor JSON’ni nusxalang.</li>
+          <li><strong>GitHub’da faylni saqlang.</strong> Jamoa reposidan fork oling, raqamingizga mos faylni alohida branch’da tahrirlang va commit qiling.</li>
+          <li><strong>PR yuboring.</strong> Fork’dagi branch’ingizdan jamoaning <code>main</code> tarmog‘iga Pull Request oching. Havolasini shu yerga kiriting va PDF hisobotni Telegram guruhiga joylang.</li>
+        </ol>
+        <p>O‘qituvchi tuzatish so‘rasa, o‘sha branch’da davom eting. PR birlashtirilgach, <a href="#natija">Guruh katalogi</a>da kartochkangizni ko‘ring.</p>
+      </section>
+      <div class="student-entry card" id="student-entry">
+        <form id="student-profile">
+          <h2>Ishni boshlash</h2>
+          <p>Ism-familiya va guruh PDF hisobotda yoziladi.</p>
+          <label for="first-name">Ism</label><input id="first-name" name="firstName" autocomplete="given-name" required maxlength="60" placeholder="Masalan, Aziz">
+          <label for="last-name">Familiya</label><input id="last-name" name="lastName" autocomplete="family-name" required maxlength="60" placeholder="Masalan, Karimov">
+          <label for="group-name">Guruh</label><input id="group-name" name="group" required maxlength="40" placeholder="Masalan, SWE26-101">
+          <label for="entry-slot">Vazifa raqami</label><select id="entry-slot" required><option value="">Raqamni tanlang</option></select><small id="entry-help"></small>
+          <div id="entry-task-preview" class="entry-task-preview" aria-live="polite" hidden><strong id="entry-task-title"></strong><p id="entry-task-instruction"></p></div>
+          <button class="button accent" type="submit">Vazifani boshlash</button>
+          <p id="student-profile-feedback" class="form-error" role="status"></p>
+        </form>
+        <div class="student-photo"><div><strong>Bitta kartochka, bitta hissa</strong><p>Guruhdoshingiz katalogda manba nomi, havolasi va undan nima o‘rganishini ko‘radi.</p><a href="#tushuntirish">Loyiha va namunani ko‘rish</a></div></div>
+      </div>
+      <div id="student-workspace" hidden>
+        <div class="card student-bar">
+          <div><strong id="student-name"></strong><span id="student-group"></span></div>
+          <span class="tag sky" id="student-slot-caption"></span>
+          <button class="button outline" type="button" id="edit-student">Ma’lumotlarni tahrirlash</button>
+          <button class="button outline" type="button" id="share-task" hidden>Vazifa havolasini nusxalash</button>
+        </div>
+        <nav class="lab-steps" aria-label="Talaba ishining bosqichlari">
+          <button type="button" data-lab-step="0"><span>1</span> Kartochkani tayyorlash</button>
+          <button type="button" data-lab-step="1" disabled><span>2</span> O‘zgarishni yuborish</button>
+          <button type="button" data-lab-step="2" disabled><span>3</span> PDF hisobot</button>
+        </nav>
+
+        <div data-lab-panel="0">
+          <div class="student-grid">
+            <form class="card panel assignment draft-form" id="draft-form">
+              <div class="panel-head"><div><p class="eyebrow">TOPSHIRIQ</p><h2 id="task-action"></h2></div><span class="tag sky" id="task-category"></span></div>
+              <div class="task-brief"><p id="task-topic"></p><p id="task-instruction"></p><p id="task-criterion"></p></div>
+              <p class="task-file">O‘zgartiriladigan fayl <code id="task-path"></code></p>
+              <label for="draft-title">Resurs nomi <span class="field-ready" data-ready="title" hidden>Tayyor</span></label><input id="draft-title" name="title" required maxlength="120">
+              <label for="draft-url">Havola <span class="field-ready" data-ready="url" hidden>Tayyor</span></label><input id="draft-url" name="url" required type="url" maxlength="400" placeholder="https://">
+              <label for="draft-description">Resurs nima uchun foydali? <span class="field-ready" data-ready="description" hidden>Tayyor</span></label><textarea id="draft-description" name="description" required rows="3" maxlength="240"></textarea>
+              <details class="sample-details"><summary>Yordam va misol</summary><p id="task-example"></p><a id="task-example-link" href="#" target="_blank" rel="noopener noreferrer">Namuna manbasini ochish</a></details>
+              <p class="form-error" id="draft-feedback" role="status"></p>
+              <button class="button accent" type="submit">Kartochkani tekshirib davom etish</button>
+            </form>
+            <div class="draft-visual">
+              <article class="card live-card">
+                <p class="eyebrow">KARTOCHKANING JONLI KO‘RINISHI</p>
+                <h2 id="draft-card-title">Resurs nomi</h2>
+                <p id="draft-card-description">Bu yerda izohingiz ko‘rinadi.</p>
+                <a id="draft-card-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Resursni ochish</a>
+              </article>
+              <details class="card code-details">
+                <summary>GitHub uchun fayl matni (JSON)</summary>
+                <p>Bu matn avtomatik tayyorlanadi. Keyingi qadamda GitHub’dagi faylga joylaysiz.</p>
+                <div class="terminal dark-surface" data-theme="dark"><code class="tag terminal-tag" id="task-filename"></code><pre class="json" id="task-json" aria-label="Jonli JSON"></pre></div>
+                <button class="button outline" id="copy-task-json" type="button">Fayl matnini nusxalash</button>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <div data-lab-panel="1" hidden>
+          <section class="card guide" aria-labelledby="guide-title">
+            <div class="guide-heading">
+              <div><p class="eyebrow" id="guide-eyebrow"></p><h2 id="guide-title" tabindex="-1"></h2><p id="guide-subtitle"></p></div>
+              <button class="button outline" type="button" id="guide-mode-toggle" hidden></button>
+            </div>
+            <div id="practice-guide" hidden>
+              <div class="journey-track" aria-label="O‘zgarishning yo‘li">
+                <div id="practice-local"><strong>Kompyuter</strong><span id="practice-local-label">Fayl tayyor</span></div>
+                <span aria-hidden="true">→</span>
+                <div id="practice-fork"><strong>GitHub’dagi nusxa</strong><span id="practice-fork-label">Hali yuborilmadi</span></div>
+                <span aria-hidden="true">→</span>
+                <div id="practice-main"><strong>Guruh katalogi</strong><span id="practice-main-label">Kartochka kutilmoqda</span></div>
+              </div>
+              <div class="guide-detail"><h3 id="practice-card-name"></h3><p id="practice-feedback" role="status"></p></div>
+            </div>
+            <div id="real-guide" hidden>
+              <div class="guide-route" aria-label="GitHub topshirig‘i qadamlari"><span data-git-dot="0">1. Nusxa oling</span><span data-git-dot="1">2. Faylni saqlang</span><span data-git-dot="2">3. Taklif yuboring</span></div>
+              <div class="guide-detail" data-git-panel="0">
+                <p>GitHub hisobingizga kiring. Ochilgan oynada <strong>Create fork</strong>ni bosing. <strong>Fork</strong> — loyiha fayllarining GitHub’dagi shaxsiy nusxasi.</p>
+                <a class="button accent" data-repo-link data-repo-suffix="/fork" href="#" hidden>GitHub’da nusxa olish</a>
+              </div>
+              <div class="guide-detail" data-git-panel="1" hidden>
+                <p>Nusxangizda <code class="assigned-path"></code> faylini oching. Qalam belgisini bosing va tayyor matnni joylang.</p>
+                <button class="button outline" id="copy-git-json" type="button">Tayyor matnni nusxalash</button>
+                <details class="sample-details"><summary>Faylni havola orqali ochish</summary>
+                  <label for="fork-url">GitHub’dagi nusxangiz havolasi</label>
+                  <div class="fork-row"><input id="fork-url" type="url" placeholder="https://github.com/foydalanuvchi/loyiha"><button class="button outline" id="open-fork-file" type="button">Faylni ochish</button></div>
+                  <p id="fork-feedback" class="form-error" role="status"></p>
+                </details>
+                <div class="screen-example" aria-label="GitHub’da qaysi joylar bosiladi">
+                  <span>✎ <strong>Edit this file</strong></span><span aria-hidden="true">→</span><span><strong>Commit changes…</strong></span><span aria-hidden="true">→</span><span>Yangi branch</span>
+                </div>
+                <p><strong>Commit changes…</strong>ni bosing. Yangi tarmoq yaratish bandini tanlang, unga <code class="assigned-branch"></code> deb nom bering va tasdiqlang. <strong>Commit</strong> — o‘zgarishni tarixga yozish.</p>
+                <a class="guide-help" href="https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files" target="_blank" rel="noopener noreferrer">GitHub’ning rasmli qo‘llanmasi</a>
+              </div>
+              <div class="guide-detail" data-git-panel="2" hidden>
+                <p>Taqqoslash oynasida <strong>compare across forks</strong>ni bosing. U yerda ikki tomonni tanlaysiz.</p>
+                <div class="fork-compare"><div><small>QABUL QILADIGAN TOMON · BASE</small><strong id="guide-base"></strong><code>main</code></div><div><small>O‘ZGARISH KELADIGAN TOMON · HEAD</small><strong>Sizning nusxangiz</strong><code class="assigned-branch"></code></div></div>
+                <p><strong>Create pull request</strong>ni bosing. Ochilgan sahifa havolasini nusxalang. Shu taklif orqali o‘qituvchi sizning faylingizni ko‘rib chiqadi.</p>
+                <a class="button accent" data-repo-link data-repo-suffix="/compare" href="#" hidden>GitHub’da taqqoslash oynasini ochish</a>
+                <a class="guide-help" href="https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request-from-a-fork" target="_blank" rel="noopener noreferrer">GitHub’ning rasmli qo‘llanmasi</a>
+              </div>
+            </div>
+            <div class="guide-actions">
+              <button class="button outline" id="guide-back" type="button">Orqaga</button>
+              <button class="button accent" id="guide-next" type="button"></button>
+              <button class="button outline" data-open-repo data-repo-empty type="button">Dars reposini ulash</button>
+            </div>
+            <details class="sample-details" id="terminal-alternative"><summary>Terminal orqali bajarish</summary>
+              <p>Fork’ingizning <strong>Code</strong> menyusidan HTTPS manzilini oling, <code>git clone</code> bilan kompyuterga yuklang va loyiha papkasida terminalni oching.</p>
+              <pre class="light-code" id="task-commands"></pre>
+              <button class="button outline" id="copy-commands" type="button">Buyruqlarni nusxalash</button>
+            </details>
+          </section>
+        </div>
+
+        <div class="card report-panel" data-lab-panel="2" hidden>
+          <div><h2 id="report-title">PDF hisobotni yuklab oling</h2><p id="report-intro"></p></div>
+          <form id="report-form">
+            <div id="report-pr-fields"><label for="report-pr">GitHub’dagi taklif havolasi (Pull Request)</label>
+            <input id="report-pr" type="url" name="pr" placeholder="https://github.com/egasi/repo/pull/7" maxlength="300"><small>GitHub’da ochgan taklif sahifasining manzilini shu yerga qo‘ying.</small></div>
+            <div class="report-actions">
+              <button class="button outline" id="report-verify" type="button">PR holatini tekshirish</button>
+              <button class="button accent" id="report-download" type="submit">PDF hisobotni yuklab olish</button>
+              <button class="button accent" id="report-practice" type="button" hidden>Mashq PDF’ini yuklab olish</button>
+            </div>
+            <p id="report-feedback" role="status"></p>
+          </form>
+          <div class="report-summary">
+            <p class="eyebrow">HISOBOTDA</p><p id="report-person"></p><p id="report-task"></p><p id="report-resource"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-page="natija" aria-labelledby="title-result" hidden>
+      <div class="section-head">
+        <div><h1 id="title-result" tabindex="-1">Guruhning IT resurslari</h1><p>GitHub’dagi <code>main</code> tarmog‘idan o‘qituvchi qabul qilgan kartochkalar ko‘rsatiladi.</p></div>
+        <button class="button outline" id="refresh-catalog" type="button">Katalogni yangilash</button>
+      </div>
+      <div class="card catalog-tools">
+        <div><label for="catalog-search">Kartochka topish</label><input id="catalog-search" type="search" placeholder="Masalan, Git yoki Python"></div>
+        <button class="button outline" id="catalog-mine" type="button" aria-pressed="false" hidden>Mening kartochkam</button>
+        <a class="result-pr-link" href="#vazifa">Vazifa va hisobotga qaytish</a>
+      </div>
+      <div class="result-grid catalog-grid">
+        <div>
+          <p class="catalog-status" id="catalog-status" role="status"></p>
+          <div class="result-catalog" id="catalog"></div><p class="card empty" id="catalog-no-results" hidden>Mos kartochka topilmadi.</p>
+        </div>
+        <details class="card review review-details"><summary>Taklifni tekshirish (Pull Request)</summary>
+          <p>Talaba shu yerda o‘z vazifasining PR holatini tekshiradi. O‘qituvchi barcha takliflarni GitHub’da ko‘rib chiqadi.</p>
+          <div class="review-code"><code id="review-file">resources/01.json</code><span aria-hidden="true">→</span><code>main</code></div>
+          <p class="review-label">SHERIGINING TEKSHIRUVI</p>
+          <ul class="review-checks">
+            <li>Belgilangan fayl tahrirlangan.</li>
+            <li>Resurs havolasi ochiladi.</li>
+            <li>Izoh resurs nima uchun foydali ekanini aytadi.</li>
+          </ul>
+          <form id="pr-form">
+            <label for="pr-input">PR havolasi</label>
+            <input id="pr-input" name="pull-request" required type="url" placeholder="https://github.com/egasi/repo/pull/7" autocomplete="off">
+            <button class="button accent" id="pr-verify" type="submit">PR holatini tekshirish</button>
+          </form>
+          <p class="pr-feedback" id="pr-feedback" role="status"></p>
+          <a class="result-pr-link" id="pr-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Pull Request’ni GitHub’da ochish</a>
+        </details>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>Katta o‘qituvchi: Ergashev Muhammadsodiq</span><span>80 daqiqa · 2 akademik soat</span>
+    </footer>
+  </main>
+
+  <dialog id="repo-dialog">
+    <form id="repo-form">
+      <div class="dialog-head"><h2>Public GitHub reposi</h2><button class="header-button" id="close-repo" type="button" aria-label="Yopish">×</button></div>
+      <p>O‘qituvchi bergan GitHub loyiha havolasini kiriting. Shundan keyin o‘zgarishni shu loyihaga yuborish yo‘li ko‘rinadi.</p>
+      <label for="repo-input">Repozitoriy havolasi</label>
+      <input id="repo-input" name="repository" required placeholder="https://github.com/egasi/repo" autocomplete="off" spellcheck="false">
+      <p class="form-error" id="repo-feedback" role="status"></p>
+      <div class="dialog-actions"><button class="button accent" type="submit">Repo bilan bog‘lash</button><button class="button outline" id="clear-repo" type="button" hidden>Asosiy sozlamaga qaytish</button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

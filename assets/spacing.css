@@ -1,0 +1,44 @@
+/* ============================================================
+   Cyber University Academic Design System v1.0
+   SPACING, GRID & LAYOUT TOKENS
+   8px base rhythm. Presentation grid = 1920×1080, 12 columns.
+   ============================================================ */
+
+:root {
+  /* --- Spacing scale (8px rhythm) ------------------------------ */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* --- Presentation grid (1920×1080) --------------------------- */
+  --slide-w: 1920px;
+  --slide-h: 1080px;
+  --slide-margin: 96px;   /* outer safe margin       */
+  --slide-columns: 12;    /* @kind other */
+  --slide-gutter: 32px;   /* column gutter           */
+  --slide-safe-top: 72px; /* header safe zone        */
+  --slide-safe-bottom: 72px;
+
+  /* --- Card / container geometry ------------------------------- */
+  --card-padding: 32px;
+  --card-padding-lg: 48px;
+  --card-radius: var(--radius-lg);
+  --card-border: var(--border-hairline);
+
+  /* --- Word document grid (A4) --------------------------------- */
+  --doc-page-w: 210mm;    /* @kind spacing */
+  --doc-page-h: 297mm;    /* @kind spacing */
+  --doc-margin-top: 20mm;
+  --doc-margin-bottom: 20mm;
+  --doc-margin-inner: 30mm;  /* binding edge */
+  --doc-margin-outer: 15mm;
+  --doc-body-size: 14pt;     /* Times New Roman body */
+  --doc-line-height: 1.5;
+}
